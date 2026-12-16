@@ -3,4 +3,4 @@
 :HL["/dime-que-necesitas/_next/static/media/e09a3b91bd741a49-s.p.1lywp3x9jvm8e.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"instalar","h":96,"c":"$Q2"}]]
-0:{"b":"E0WmhfkdxrstYErutRG-N","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Jmn0Kwh385pDZmYrGFpFy","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
