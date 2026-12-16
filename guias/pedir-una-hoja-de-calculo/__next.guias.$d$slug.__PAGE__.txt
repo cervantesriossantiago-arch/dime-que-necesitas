@@ -1,0 +1,44 @@
+1:"$Sreact.fragment"
+2:"/dime-que-necesitas/_next/static/chunks/3830cg944gsfr.js"
+3:I[74351,["$2"],"Proveedor"]
+4:I[84542,["$2"],"Cabecera"]
+5:I[39756,["$2"],"default"]
+6:"/dime-que-necesitas/_next/static/chunks/1cftar_fiqxlg.js"
+7:I[58298,["$2","$6"],"default"]
+8:I[37457,["$2"],"default"]
+9:"/dime-que-necesitas/_next/static/chunks/0848u2ofvewy5.js"
+a:"/dime-que-necesitas/_next/static/chunks/39rbyags9_sxw.js"
+b:"/dime-que-necesitas/_next/static/chunks/0olid303f_5y8.js"
+c:I[22016,["$2","$9","$a","$b"],""]
+15:I[76162,["$2","$9","$a","$b"],"SeccionVista"]
+16:I[53047,["$2","$9","$a","$b"],"Aplicar"]
+1e:"ViewportBoundary"
+1f:I[97367,["$2"],"$1e"]
+20:"MetadataBoundary"
+21:I[97367,["$2"],"$20"]
+22:"$Sreact.suspense"
+23:I[27201,["$2"],"IconMark"]
+:HL["/dime-que-necesitas/_next/static/chunks/35jn4e48jiral.css","style"]
+e:X
+11:X
+11:C
+14:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"in pagina lectura","children":[["$","p",null,{"children":["$","$Lc",null,{"href":"/guias","children":"Todas las guías"}]}],["$","h1",null,{"children":"Cómo pedir una hoja de cálculo sin saber fórmulas"}],["$","p",null,{"className":"entradilla","children":"Describe las filas, los totales y quién la va a usar."}],[["$","$L15","Piensa en una fila",{"s":{"titulo":"Piensa en una fila","parrafos":["Cada fila es una cosa que pasó: una compra, una venta, una llamada. Escribe qué sabrías de ella. De una compra sabes la fecha, en qué fue, cuánto costó y quién pagó. Esas son tus columnas."]}}],["$","$L15","Luego piensa en la pregunta",{"s":{"titulo":"Luego piensa en la pregunta","parrafos":["Una hoja responde preguntas. “¿Cuánto gasté en comida este mes?” pide un total por mes y por categoría. Di la pregunta y no te preocupes por el nombre de la fórmula."]}}],["$","$L15","Detalles que evitan rehacerla",{"s":{"titulo":"Detalles que evitan rehacerla","lista":["Si la usan dos personas o más, pide una columna con el nombre.","Pide listas para elegir la categoría; así “Comida” y “comidas” no se cuentan por separado.","Pide tres filas de ejemplo y bórralas al empezar.","Una hoja para anotar y otra para los totales."]}}],["$","$L15","Comprueba los totales",{"s":{"titulo":"Comprueba los totales","parrafos":["Escribe tres movimientos con números redondos y suma a mano. Si el total coincide, ya puedes confiar en ella."]}}]],["$","$L16",null,{"texto":"Organizar mis gastos en Excel"}],["$","p",null,{"className":"nota","children":["Publicada el ",["$","time",null,{"dateTime":"2026-12-15","children":"15 de diciembre de 2026"}],". Redactada con ayuda de IA."]}],["$","nav",null,{"aria-label":"Otras guías","children":[["$","h2",null,{"children":"Sigue con otra"}],["$","ul",null,{"children":[["$","li","empezar-sin-saber-que-necesitas",{"children":["$","$Lc",null,{"href":"/guias/empezar-sin-saber-que-necesitas","children":"Cómo empezar cuando no sabes qué necesitas"}]}],"$L17","$L18"]}]]}]]}],["$L19","$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+12:[["children",{"s":{"n":"slug","t":"d","k":"pedir-una-hoja-de-calculo","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@13","v":"$11","s":"$e"},"c":"$Q14"}]]
+f:[["children",{"s":"guias","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@10","v":"$11","s":"$e"},"c":"$Q12"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/dime-que-necesitas/_next/static/chunks/35jn4e48jiral.css","precedence":"next"}],["$","script","script-0",{"src":"/dime-que-necesitas/_next/static/chunks/3830cg944gsfr.js","async":true}]],["$","html",null,{"lang":"es-MX","className":"laVBMq_variable sUsbQW_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"httpEquiv":"Content-Security-Policy","content":"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"}],["$","script",null,{"src":"/dime-que-necesitas/tema.js"}]]}],["$","body",null,{"children":[["$","a",null,{"className":"saltar","href":"#contenido","children":"Ir al contenido"}],["$","$L3",null,{"children":[["$","$L4",null,{}],["$","main",null,{"id":"contenido","children":["$","$L5",null,{"parallelRouterKey":"children","error":"$7","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/dime-que-necesitas/_next/static/chunks/1cftar_fiqxlg.js","async":true}]],"template":["$","$L8",null,{}],"notFound":[["$","div",null,{"className":"in pagina angosta","children":[["$","h1",null,{"children":"Esta página no existe"}],["$","p",null,{"children":"Puede que la dirección haya cambiado."}],["$","p",null,{"children":["$","$Lc",null,{"className":"boton","href":"/","children":"Ir al inicio"}]}]]}],[]]}]}],["$","footer",null,{"className":"pie-sitio","children":["$","div",null,{"className":"in","children":[["$","p",null,{"children":["Dime qué necesitas",". Gratis y sin registro."]}],["$","nav",null,{"aria-label":"Pie","children":[["$","$Lc",null,{"href":"/guias","children":"Guías"}],["$","$Lc",null,{"href":"/privacidad","children":"Privacidad"}],["$","$Lc",null,{"href":"/terminos","children":"Términos"}],["$","$Lc",null,{"href":"/ajustes","children":"Ajustes"}]]}]]}]}]]}]]}]]}]]}],"p":"$@d","v":null,"s":"$e"},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#17111a","media":"(prefers-color-scheme: dark)"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Cómo pedir una hoja de cálculo sin saber fórmulas | Dime qué necesitas"}],["$","meta","1",{"name":"description","content":"Describe las filas, los totales y quién la va a usar."}],["$","link","2",{"rel":"canonical","href":"https://cervantesriossantiago-arch.github.io/dime-que-necesitas/guias/pedir-una-hoja-de-calculo/"}],["$","meta","3",{"property":"og:title","content":"Dime qué necesitas. Llega con la idea a medias."}],["$","meta","4",{"property":"og:description","content":"Cuéntalo con tus palabras. Te hacemos preguntas sencillas, una a la vez, y preparamos el resultado contigo. Gratis y sin registro."}],["$","meta","5",{"property":"og:site_name","content":"Dime qué necesitas"}],["$","meta","6",{"property":"og:locale","content":"es_MX"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"Dime qué necesitas. Llega con la idea a medias."}],["$","meta","10",{"name":"twitter:description","content":"Cuéntalo con tus palabras. Te hacemos preguntas sencillas, una a la vez, y preparamos el resultado contigo. Gratis y sin registro."}],["$","link","11",{"rel":"icon","href":"/dime-que-necesitas/icon.svg?icon.3m0j0mtul9c9u.svg","sizes":"any","type":"image/svg+xml"}],["$","$L23","12",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@24","v":null,"s":"$e"}},"u":"$@25","b":"-WB1NBPHhUO5q2F-ByIyT"}
+26:I[97367,["$2"],"OutletBoundary"]
+17:["$","li","examen-de-practica",{"children":["$","$Lc",null,{"href":"/guias/examen-de-practica","children":"Cómo preparar un examen de práctica que sí ayude"}]}]
+18:["$","li","describir-una-imagen",{"children":["$","$Lc",null,{"href":"/guias/describir-una-imagen","children":"Cómo describir una imagen para que salga como la imaginas"}]}]
+19:["$","script","script-0",{"src":"/dime-que-necesitas/_next/static/chunks/0848u2ofvewy5.js","async":true}]
+1a:["$","script","script-1",{"src":"/dime-que-necesitas/_next/static/chunks/39rbyags9_sxw.js","async":true}]
+1b:["$","script","script-2",{"src":"/dime-que-necesitas/_next/static/chunks/0olid303f_5y8.js","async":true}]
+1c:["$","$L26",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+e:300
+27:null
+25:true
+e:C
+13:"$undefined"
+10:"$undefined"
+d:"$undefined"
+24:"$undefined"
+1d:"$undefined"

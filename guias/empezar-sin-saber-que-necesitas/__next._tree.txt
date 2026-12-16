@@ -1,0 +1,7 @@
+:HL["/dime-que-necesitas/_next/static/chunks/35jn4e48jiral.css","style"]
+:HL["/dime-que-necesitas/_next/static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/dime-que-necesitas/_next/static/media/e09a3b91bd741a49-s.p.1lywp3x9jvm8e.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"empezar-sin-saber-que-necesitas","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"guias","h":262240,"c":"$Q2"}]]
+0:{"b":"-WB1NBPHhUO5q2F-ByIyT","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
