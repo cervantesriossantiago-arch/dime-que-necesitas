@@ -1,5 +1,5 @@
-:HL["/dime-que-necesitas/_next/static/chunks/35jn4e48jiral.css","style"]
+:HL["/dime-que-necesitas/_next/static/chunks/3i939ifrl6_a-.css","style"]
 :HL["/dime-que-necesitas/_next/static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/dime-que-necesitas/_next/static/media/e09a3b91bd741a49-s.p.1lywp3x9jvm8e.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"-WB1NBPHhUO5q2F-ByIyT","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"nzqDvHITfVJ7s-MCn2-3k","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
